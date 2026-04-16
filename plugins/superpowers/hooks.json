@@ -1,0 +1,8 @@
+{
+  "hooks": [
+    {
+      "name": "[TODO: hook-name]",
+      "description": "[TODO: Describe when this hook should run]"
+    }
+  ]
+}

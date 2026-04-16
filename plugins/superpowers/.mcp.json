@@ -1,0 +1,9 @@
+{
+  "servers": [
+    {
+      "name": "[TODO: server-name]",
+      "transport": "[TODO: stdio|http|sse]",
+      "command": "[TODO: command or URL]"
+    }
+  ]
+}

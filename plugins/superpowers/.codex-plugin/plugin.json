@@ -1,0 +1,48 @@
+{
+  "name": "superpowers",
+  "version": "[TODO: 0.1.0]",
+  "description": "[TODO: Brief plugin description]",
+  "author": {
+    "name": "[TODO: Author Name]",
+    "email": "[TODO: author@example.com]",
+    "url": "[TODO: https://example.com]"
+  },
+  "homepage": "[TODO: https://docs.example.com/superpowers]",
+  "repository": "[TODO: https://github.com/example/superpowers]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "[TODO: keyword1]",
+    "[TODO: keyword2]"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "[TODO: Superpowers]",
+    "shortDescription": "[TODO: Short description for subtitle]",
+    "longDescription": "[TODO: Long description for details page]",
+    "developerName": "[TODO: Developer Name]",
+    "category": "Productivity",
+    "capabilities": [
+      "[TODO: Capability 1]",
+      "[TODO: Capability 2]"
+    ],
+    "websiteURL": "[TODO: https://example.com]",
+    "privacyPolicyURL": "[TODO: https://example.com/privacy]",
+    "termsOfServiceURL": "[TODO: https://example.com/terms]",
+    "defaultPrompt": [
+      "[TODO: Starter prompt 1]",
+      "[TODO: Starter prompt 2]",
+      "[TODO: Starter prompt 3]"
+    ],
+    "brandColor": "[TODO: #3B82F6]",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "screenshots": [
+      "./assets/screenshot1.png",
+      "./assets/screenshot2.png",
+      "./assets/screenshot3.png"
+    ]
+  }
+}
