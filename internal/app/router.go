@@ -10,7 +10,7 @@ import (
 	"go-rest/internal/middleware"
 )
 
-func newRouter(logger zerolog.Logger, userHandler *handler.UserHandler, maxUploadBytes int64) *gin.Engine {
+func newRouter(logger zerolog.Logger, healthHandler *handler.HealthHandler, userHandler *handler.UserHandler, auditRecorder middleware.AuditRecorder, maxUploadBytes int64) *gin.Engine {
 	router := gin.New()
 	router.MaxMultipartMemory = maxUploadBytes
 
@@ -18,9 +18,10 @@ func newRouter(logger zerolog.Logger, userHandler *handler.UserHandler, maxUploa
 	router.Use(middleware.RequestID())
 	router.Use(middleware.RequestLogger(logger))
 	router.Use(middleware.Recovery(logger))
+	router.Use(middleware.AuditLogger(logger, auditRecorder))
 	router.Use(middleware.ErrorHandler(logger))
 
-	handler.RegisterHealthRoutes(router)
+	healthHandler.RegisterRoutes(router)
 
 	v1 := router.Group("/api/v1")
 	userHandler.RegisterRoutes(v1)
